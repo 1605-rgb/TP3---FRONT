@@ -1,0 +1,53 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter - personajes</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+  <header class="filtros"> 
+      <input type="search" id="buscador" class= "buscador" Buscar por nombre o actor...> 
+   
+      <select id="filtroCasa">
+          <option value="">Todas las casas</option> 
+      </select>
+
+      <select id="filtroActor"> 
+          <option value="">Todas los Actores</option>
+      </select>
+  </header>
+
+  <main class="personajes" id="personajesContainer"></main>    
+
+  <section class="addPersonaje">
+    <form id="agregarPersonajeForm">
+      <h2>Agregar personaje</h2>
+      
+      <label for="nombre">Nombre completo</label>
+      <input id="nombre" placeholder="Ej:Draco Malfoy" required>
+
+      <label for="casa">Casa de Howgarts</label>
+      <input id="casa" placeholder="Ej:Slytherin" required>
+
+      <label for="apodo">Apodo</label>
+      <input id="apodo" placeholder="Ej:Draco" required>
+
+      <label for="actor">Actor / Actriz</label>
+      <input id="actor" placeholder="Ej: Tom Felton" required>
+
+      <label for="nacimiento">Fecha de nacimiento</label>
+      <input id="nacimiento" placeholder="Ej: 5 de junio de 1980">
+
+      <label for="imagen">URL de imagen</label>
+      <input id="imagen" placeholder="https://...">
+     
+      <button type="submit">Agregar Personaje</button>
+    </form>
+  </section>
+
+  <script src="./main.js"></script>
+</body>
+</html>
