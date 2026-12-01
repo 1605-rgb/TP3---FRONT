@@ -72,3 +72,16 @@ fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta a
    mostrarComidas(comidasFiltradas)
   }
   
+  function buscar() {
+    let texto = busqueda.value.toLowerCase();
+    let personajesFiltrados = personajes.filter(personaje => {
+      return personaje.fullName.toLowerCase().includes(texto) ||
+            (personaje.interpretedBy && personaje.interpretedBy.toLowerCase().includes(texto)) ||
+            (personaje.hogwartsHouse && personaje.hogwartsHouse.toLowerCase().includes(texto));
+ });
+  mostrarPersonajes(personajesFiltrados);
+}
+    
+  filtroCasa.addEventListener("change", filtrar)
+  filtroActor.addEventListener("change", filtrar)
+  busqueda.addEventListener("input", buscar)
