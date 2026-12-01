@@ -85,3 +85,28 @@ fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta a
   filtroCasa.addEventListener("change", filtrar)
   filtroActor.addEventListener("change", filtrar)
   busqueda.addEventListener("input", buscar)
+
+  function cargarOpcionesFiltros () {
+    filtroCasa.innerHTML= '<option value=""> Todas las casas </option> '
+    filtroActor.innerHTML= '<option value=""> Todos los actores </option> '
+    let listaCasas= [];
+    let listaActores= [];
+  
+         personajes.forEach(item => {
+       if (item.hogwartsHouse && !listaCasas.includes(item.hogwartsHouse)) {
+      listaCasas.push(item.hogwartsHouse);
+    }
+
+     if (item.interpretedBy && !listaActores.includes(item.interpretedBy)) {
+      listaActores.push(item.interpretedBy);
+    }
+  });
+    
+  listaCasas.forEach(casa =>{
+  filtroCasa.innerHTML += `<option value="${casa}">${casa}</option>`;
+}); 
+
+  listaActores.forEach(actor => {
+  filtroActor.innerHTML += `<option value="${actor}">${actor}</option>`;
+ });
+}
