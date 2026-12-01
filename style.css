@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0; 
+}
+
+body {
+  background-color: #f4efe4;
+  color: #1c1917;
+  padding: 20px 20px 50px; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.filtros {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #740001;
+  border: 2px solid #d3a625;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin: 0 auto 35px auto;
+  width: 100%;
+  max-width: 1200px;
+  padding: 25px 35px;
+}
+
+.filtros input, 
+.filtros select {
+  padding: 11px 16px;
+  border: 2px solid #d3a625;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #fdfaf5; 
+  color: #1c1917;  
+}
+
+.filtros input {
+  flex: 1;
+  min-width: 260px; 
+  max-width: 450px;
+}
+
+.filtros select {
+  min-width: 200px; 
+  cursor: pointer;
+}
+
+.filtros input:focus,
+.filtros select:focus {
+  border-color: #d3a625;
+  box-shadow: 0 0 0 3px #f5efe640;
+}
