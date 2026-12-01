@@ -61,3 +61,14 @@ fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta a
   const filtroCasa = document.getElementById("filtroCasa")
   const filtroActor = document.getElementById("filtroActor")
   const busqueda = document.getElementById("buscador")
+
+   function filtrar() {
+    let personajesFiltrados = personajes.filter(personaje =>{
+      const coincideCasa = filtroCasa.value === "" ||personaje.hogwartsHouse === filtroCasa.value; 
+      const coincideActor = filtroActor.value === "" ||personaje.interpretedBy === filtroActor.value; 
+           return coincideCasa && coincideactor;
+  }); 
+   
+   mostrarComidas(comidasFiltradas)
+  }
+  
