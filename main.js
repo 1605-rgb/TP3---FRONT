@@ -1,0 +1,63 @@
+ /*
+    Cargar comidas en memoria desde el JSON
+*/
+let comidas = [];
+fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta al archivo JSON
+  .then(response => response.json())  // Convertir la respuesta en JSON
+  .then(data => {                     // Aquí tienes acceso al JSON en formato de objeto JS
+    console.log('Personajes cargados desde API:', data);
+    personajes = data;
+    mostrarPersonajes(personajes);
+    cargarOpcionesFiltros();
+  })
+  .catch(error => {
+    console.error('Error al cargar la API:', error);
+  });
+
+  const personajesContainer = document.getElementById('personajesContainer');
+ 
+  function mostrarPersonajes(lista = personajes) { 
+        personajesContainer.innerHTML = "";
+  
+      lista.forEach ( personaje =>  {
+      const casa = personaje.hogwartsHouse || "Sin casa";
+      const foto = personaje.image || "https://via.placeholder.com/300x400?text=Sin+Foto";
+        
+        personajesContainer.innerHTML += `
+       <article class="card">
+        <img src="${foto}" alt="${personaje.fullName}">
+        <h2>${personaje.fullName}</h2>
+        <span class="casa">${casa}</span>
+        <p><strong>Apodo:</strong> ${personaje.nickname || "-"}</p>
+        <p><strong>Actor:</strong> ${personaje.interpretedBy || "Desconocido"}</p>
+        <p><strong>Nacimiento:</strong> ${personaje.birthdate || "Desconocido"}</p>
+      </article>
+    `;
+  });
+}
+
+ 
+  const agregarPersonajeForm = document.getElementById("agregarPersonajeForm");
+
+  agregarPersonajeForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+  
+    let nuevaPersonaje = {
+      fullName: event.target.nombre.value,
+      hogwartsHouse: event.target.casa.value,
+      nickname: event.target.apodo.value,
+      interpretedBy: event.target.actor.value,
+      birthdate: event.target.nacimiento.value,
+      image: event.target.imagen.value 
+    };
+  
+    personaje.push(nuevaPersonaje);
+    mostrarPersonajes(personajes);
+    cargarOpcionesFiltros();
+    alert("Su personaje fue guardado");
+    event.target.reset();
+  });
+ 
+  const filtroCasa = document.getElementById("filtroCasa")
+  const filtroActor = document.getElementById("filtroActor")
+  const busqueda = document.getElementById("buscador")
