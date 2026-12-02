@@ -139,7 +139,62 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
+#agregarPersonajeForm{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 
+#agregarPersonajeForm h2 {
+  text-align: center;
+  color: #f5d061; 
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #8c6d1f; 
+}
+
+#agregarPersonajeForm label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #f5d061; 
+  margin-top: 4px;
+}
+
+#agregarPersonajeForm input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #8c6d1f; 
+  border-radius: 8px;
+  background-color: #140809;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+#agregarPersonajeForm input:focus {
+  border-color: #833939; 
+  background-color: #1c0b0c; 
+  box-shadow: 0 0 0 3px #d3a6254d;
+}
+
+#agregarPersonajeForm button {
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600; 
+  font-size: 0.95rem; 
+}
+
+button[type="submit"] {
+  background-color: #740001; 
+  color: #f5d061;
+  border: 1px solid #d3a625;
+  margin-top: 6px;
+}
+
+button[type="submit"]:hover {
+  background-color: #9e1b1e;
+}
 
 
 
