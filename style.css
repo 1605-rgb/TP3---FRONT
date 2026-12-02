@@ -5,8 +5,8 @@
 }
 
 body {
-  background-color: #f4efe4;
-  color: #1c1917;
+  background-color: #e2d5c3;
+  color: #f5efe6;
   padding: 20px 20px 50px; 
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -17,7 +17,7 @@ body {
   gap: 25px;
   flex-wrap: wrap;
   justify-content: center;
-  background-color: #161c2e;
+  background-color: #4a0404; 
   border: 2px solid #d3a625;
   border-radius: 12px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
@@ -30,10 +30,10 @@ body {
 .filtros input, 
 .filtros select {
   padding: 11px 16px;
-  border: 2px solid #4a5578;
+  border: 2px solid #8c6d1f;
   border-radius: 8px;
   font-size: 0.95rem;
-  background-color: #0f1422;
+  background-color: #1c0b0c;
   color: #f0ece1;
 }
 
@@ -78,10 +78,10 @@ body {
 }
 
 .card{
-  background-color: #fdfaf5;
+  background-color: #1f0e10; 
   border-radius: 12px;
-  border: 1px solid #e2d5c3;
-  border-top: 5px solid #6b1d2f;
+  border: 1px solid #d3a625;
+  border-top: 5px solid #740001;
   padding: 22px;
   box-shadow: 0 6px 15px #2b211f12;
   display: flex;
@@ -95,6 +95,51 @@ body {
   object-fit: cover;    
   object-position: top; 
   border-radius: 8px;
+  margin-bottom: 4px;
+  border: 1px solid #8c6d1f;
 }
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px #6e1e2a24;
+}
+
+.card h2 {
+  color: #f5d061;
+  font-size: 1.2rem; 
+  margin-bottom: 2px;
+}
+
+.card p {
+  color: #e6dccf; 
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.card.casa {
+  align-self: flex-start;
+  display: inline-block;
+  background-color: #6b1d2f;
+  color: #f5d061;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600; 
+  letter-spacing: 0.3px;
+}
+
+.addPersonaje {
+  max-width: 520px;
+  margin: 45px auto 0 auto;
+  background-color: #1f0e10;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #d3a625;
+  border-top: 6px solid #6b1d2f; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
 
 
