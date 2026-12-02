@@ -1,7 +1,7 @@
  /*
     Cargar comidas en memoria desde el JSON
 */
-let comidas = [];
+let personajes = [];
 fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta al archivo JSON
   .then(response => response.json())  // Convertir la respuesta en JSON
   .then(data => {                     // Aquí tienes acceso al JSON en formato de objeto JS
@@ -51,7 +51,7 @@ fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta a
       image: event.target.imagen.value 
     };
   
-    personaje.push(nuevaPersonaje);
+    personajes.push(nuevaPersonaje);
     mostrarPersonajes(personajes);
     cargarOpcionesFiltros();
     alert("Su personaje fue guardado");
@@ -66,10 +66,10 @@ fetch('https://potterapi-fedeperin.vercel.app/es/characters')          // Ruta a
     let personajesFiltrados = personajes.filter(personaje =>{
       const coincideCasa = filtroCasa.value === "" ||personaje.hogwartsHouse === filtroCasa.value; 
       const coincideActor = filtroActor.value === "" ||personaje.interpretedBy === filtroActor.value; 
-           return coincideCasa && coincideactor;
+           return coincideCasa && coincideActor;
   }); 
    
-   mostrarComidas(comidasFiltradas)
+   mostrarPersonajes(personajesFiltrados)
   }
   
   function buscar() {
